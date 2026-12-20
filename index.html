@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Red Flags: The Marriage</title>
-<meta name="claude:search" content="Sales and support page for Red Flags: The Marriage, a first-person psychological horror game about a couple and a priest who promises to restore their marriage. Dark scroll-driven landing page with masked game screenshots, red and black type, a gallery, a pay-what-you-want section, a player reviews form and a goal to bring the game to Steam.">
+<meta name="claude:search" content="Sales and support page for Red Flags: The Marriage, a first-person psychological horror game about a couple and a priest who promises to restore their marriage. Dark scroll-driven landing page with masked game screenshots, red and black type, a gallery, a pay-what-you-want section, a player reviews form and a goal to bring the game to Steam, in English, Brazilian Portuguese and Spanish.">
 <meta name="description" content="Red Flags: The Marriage. A first-person psychological horror game. Some vows should never be kept.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
@@ -40,8 +40,14 @@ nav .ig{font-size:24px;color:var(--ink);text-decoration:none;display:grid;place-
 nav .ig:hover,footer .ig:hover{color:var(--red)}
 @media(min-width:761px){nav .ig{margin-left:-4px}}
 footer .ig i{font-size:20px;vertical-align:-2px;margin-right:6px}
+.langs{display:flex;border:1px solid var(--line)}
+.langs button{min-width:44px;min-height:40px;border:0;background:transparent;color:var(--mute);font:inherit;font-size:15px;letter-spacing:.1em;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--red);color:#000}
+.langs button:hover{color:var(--ink)}
+@media(max-width:760px){.langs{margin-left:auto}.langs+.ig{margin-left:0}nav{gap:10px}nav .mark{height:28px}nav .btn{padding:8px 12px;font-size:13px}}
+@media(max-width:440px){nav>.btn{display:none}}
 nav .btn{min-height:40px;padding:8px 18px;font-size:15px}
-@media(max-width:760px){nav .links{display:none}nav .ig{margin-left:auto}}
+@media(max-width:760px){nav .links{display:none}}
 
 /* masked full-bleed backgrounds */
 .bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
@@ -237,30 +243,31 @@ footer a:hover{color:var(--red)}
 
 <nav id="nav">
   <a href="#top" aria-label="Back to top"><img class="mark" src="assets/logo.png" alt="Red Flags: The Marriage"></a>
-  <div class="links"><a href="#story">The story</a><a href="#cast">Characters</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#support">Support</a></div>
+  <div class="links"><a href="#story"><span data-t="t0">The story</span></a><a href="#cast"><span data-t="t1">Characters</span></a><a href="#gallery"><span data-t="t2">Gallery</span></a><a href="#reviews"><span data-t="t3">Reviews</span></a><a href="#support"><span data-t="t4">Support</span></a></div>
+  <div class="langs" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="pt">BR</button><button type="button" data-lang="es">ES</button></div>
   <a class="ig" data-ig href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-  <a class="btn" href="#support">Get the game</a>
+  <a class="btn" href="#support"><span data-t="t5">Get the game</span></a>
 </nav>
 
 <header class="hero" id="top">
   <div class="bg fade-b"><img src="assets/gallery/01-church-at-night.jpg" alt=""></div>
   <div class="wrap center">
     <img class="logo rv" src="assets/logo.png" alt="Red Flags: The Marriage">
-    <p class="tag rv d1">Some vows should never be kept.</p>
-    <p class="sub rv d2">A first-person psychological horror game</p>
-    <p class="date rv d2">January 12, 2027</p>
+    <p class="tag rv d1"><span data-t="t6">Some vows should never be kept.</span></p>
+    <p class="sub rv d2"><span data-t="t7">A first-person psychological horror game</span></p>
+    <p class="date rv d2"><span data-t="t8">January 12, 2027</span></p>
     <div class="cta rv d3">
-      <a class="btn" href="#support">Get it for $3.90</a>
-      <a class="btn ghost" href="#steam"><i class="fa-brands fa-steam"></i> Help bring it to Steam</a>
+      <a class="btn" href="#support"><span data-t="t9">Get it for $3.90</span></a>
+      <a class="btn ghost" href="#steam"><span data-t="t10"><i class="fa-brands fa-steam"></i> Help bring it to Steam</span></a>
     </div>
   </div>
-  <div class="scrollhint">Scroll</div>
+  <div class="scrollhint"><span data-t="t11">Scroll</span></div>
 </header>
 
 <section class="concept center">
   <div class="wrap">
-    <p class="kicker rv">Every marriage has signs</p>
-    <h2 class="big rv d1" style="margin-top:22px">They chose<br>not to <span class="red flick rv d2">see</span> them.</h2>
+    <p class="kicker rv"><span data-t="t12">Every marriage has signs</span></p>
+    <h2 class="big rv d1" style="margin-top:22px"><span data-t="t13">They chose<br>not to <span class="red flick rv d2">see</span> them.</span></h2>
   </div>
 </section>
 
@@ -269,11 +276,11 @@ footer a:hover{color:var(--red)}
   <div class="wrap split">
     <div class="frame rv"><img src="assets/gallery/03-dinner.jpg" alt="Bill and Jess eating dinner in silence in a dim kitchen"></div>
     <div>
-      <p class="kicker rv">The story</p>
-      <h2 class="rv d1">A quiet house.<br>A <span class="red">helping</span> hand.</h2>
-      <p class="rv d2">Bill and Jess are tired. Their marriage has gone quiet in all the wrong ways.</p>
-      <p class="rv d2">So when Father Lawson, a gentle priest from the town church, offers to help, they let him in. Into their home. Into their nights. Into their marriage.</p>
-      <p class="rv d3">You play as Bill. The signs are everywhere. <span class="red">Whether you see them is up to you.</span></p>
+      <p class="kicker rv"><span data-t="t0">The story</span></p>
+      <h2 class="rv d1"><span data-t="t14">A quiet house.<br>A <span class="red">helping</span> hand.</span></h2>
+      <p class="rv d2"><span data-t="t15">Bill and Jess are tired. Their marriage has gone quiet in all the wrong ways.</span></p>
+      <p class="rv d2"><span data-t="t16">So when Father Lawson, a gentle priest from the town church, offers to help, they let him in. Into their home. Into their nights. Into their marriage.</span></p>
+      <p class="rv d3"><span data-t="t17">You play as Bill. The signs are everywhere. <span class="red">Whether you see them is up to you.</span></span></p>
     </div>
   </div>
 </section>
@@ -281,21 +288,21 @@ footer a:hover{color:var(--red)}
 <section class="breather center">
   <div class="bg fade-y"><img src="assets/watcher-red.jpg" alt=""></div>
   <div class="wrap">
-    <p class="line rv">He restores<br>marriages.</p>
-    <p class="note rv d1">That's what everyone says.</p>
+    <p class="line rv"><span data-t="t18">He restores<br>marriages.</span></p>
+    <p class="note rv d1"><span data-t="t19">That's what everyone says.</span></p>
   </div>
 </section>
 
 <section class="cast" id="cast">
   <div class="wrap">
     <div class="center">
-      <p class="kicker rv">The characters</p>
-      <h2 class="rv d1">Three people.<br>One house.</h2>
+      <p class="kicker rv"><span data-t="t20">The characters</span></p>
+      <h2 class="rv d1"><span data-t="t21">Three people.<br>One house.</span></h2>
     </div>
     <div class="people">
-      <article class="person rv"><img src="assets/bill.jpg" alt="Bill"><div class="cap"><p class="role">You</p><h3>Bill</h3><p>Tired. Quiet. Still trying.</p></div></article>
-      <article class="person rv d1"><img src="assets/jess.jpg" alt="Jess"><div class="cap"><p class="role">His wife</p><h3>Jess</h3><p>She still wants to believe.</p></div></article>
-      <article class="person rv d2"><img src="assets/lawson.jpg" alt="Father Lawson"><div class="cap"><p class="role">The priest</p><h3 class="red">Father Lawson</h3><p>He only wants to help.</p></div></article>
+      <article class="person rv"><img src="assets/bill.jpg" alt="Bill"><div class="cap"><p class="role"><span data-t="t22">You</span></p><h3>Bill</h3><p><span data-t="t23">Tired. Quiet. Still trying.</span></p></div></article>
+      <article class="person rv d1"><img src="assets/jess.jpg" alt="Jess"><div class="cap"><p class="role"><span data-t="t24">His wife</span></p><h3>Jess</h3><p><span data-t="t25">She still wants to believe.</span></p></div></article>
+      <article class="person rv d2"><img src="assets/lawson.jpg" alt="Father Lawson"><div class="cap"><p class="role"><span data-t="t26">The priest</span></p><h3 class="red"><span data-t="t27">Father Lawson</span></h3><p><span data-t="t28">He only wants to help.</span></p></div></article>
     </div>
   </div>
 </section>
@@ -303,22 +310,22 @@ footer a:hover{color:var(--red)}
 <section class="feat">
   <div class="bg fade-r dim"><img src="assets/gallery/05-father-lawson.jpg" alt=""></div>
   <div class="wrap">
-    <p class="kicker rv">The game</p>
-    <h2 class="rv d1">Don't ignore<br>the signs.</h2>
+    <p class="kicker rv"><span data-t="t29">The game</span></p>
+    <h2 class="rv d1"><span data-t="t30">Don't ignore<br>the signs.</span></h2>
     <div class="list">
-      <div class="item rv"><span class="flag"></span><div>First-person narrative horror<small>You live it through Bill's eyes.</small></div></div>
-      <div class="item rv d1"><span class="flag"></span><div>About one hour long<small>One night in. One sitting.</small></div></div>
-      <div class="item rv"><span class="flag"></span><div>Dark rooms, warm lamps, fog<small>A grainy PS1 and VHS look.</small></div></div>
-      <div class="item rv d1"><span class="flag"></span><div>Slow, quiet dread<small>Small moments that feel wrong.</small></div></div>
-      <div class="item rv"><span class="flag"></span><div>A story with a secret<small>The ending tells you who he really is.</small></div></div>
-      <div class="item rv d1"><span class="flag"></span><div>Small-town America<small>At dusk, and after dark.</small></div></div>
+      <div class="item rv"><span class="flag"></span><div><span data-t="t31">First-person narrative horror<small>You live it through Bill's eyes.</small></span></div></div>
+      <div class="item rv d1"><span class="flag"></span><div><span data-t="t32">About one hour long<small>One night in. One sitting.</small></span></div></div>
+      <div class="item rv"><span class="flag"></span><div><span data-t="t33">Dark rooms, warm lamps, fog<small>A grainy PS1 and VHS look.</small></span></div></div>
+      <div class="item rv d1"><span class="flag"></span><div><span data-t="t34">Slow, quiet dread<small>Small moments that feel wrong.</small></span></div></div>
+      <div class="item rv"><span class="flag"></span><div><span data-t="t35">A story with a secret<small>The ending tells you who he really is.</small></span></div></div>
+      <div class="item rv d1"><span class="flag"></span><div><span data-t="t36">Small-town America<small>At dusk, and after dark.</small></span></div></div>
     </div>
   </div>
 </section>
 
 <section class="gallery" id="gallery">
   <div class="wrap ghead">
-    <div><p class="kicker rv">Screenshots</p><h2 class="rv d1">From inside<br>the house.</h2></div>
+    <div><p class="kicker rv"><span data-t="t37">Screenshots</span></p><h2 class="rv d1"><span data-t="t38">From inside<br>the house.</span></h2></div>
     <div class="arrows"><button id="prev" aria-label="Previous screenshot">&larr;</button><button id="next" aria-label="Next screenshot">&rarr;</button></div>
   </div>
   <div class="track" id="track" tabindex="0" aria-label="Screenshots"></div>
@@ -329,7 +336,7 @@ footer a:hover{color:var(--red)}
     <div class="screen rv">
       <img src="assets/gallery/02-the-drive.jpg" alt="">
       <span class="rec">Rec</span>
-      <div><div class="play"><i class="fa-solid fa-play"></i></div><p class="t">Trailer coming soon</p><p class="s">Stay tuned</p></div>
+      <div><div class="play"><i class="fa-solid fa-play"></i></div><p class="t"><span data-t="t39">Trailer coming soon</span></p><p class="s"><span data-t="t40">Stay tuned</span></p></div>
     </div>
   </div>
 </section>
@@ -337,7 +344,7 @@ footer a:hover{color:var(--red)}
 <section class="breather center">
   <div class="bg fade-y"><img src="assets/window-red.jpg" alt=""></div>
   <div class="wrap">
-    <p class="line rv">Till death<br>do us <span style="color:#000">part.</span></p>
+    <p class="line rv"><span data-t="t41">Till death<br>do us <span style="color:#000">part.</span></span></p>
   </div>
 </section>
 
@@ -345,15 +352,15 @@ footer a:hover{color:var(--red)}
   <div class="bg fade-y"><img src="assets/gallery/07-tail-lights.jpg" alt="" style="opacity:.3;filter:blur(3px)"></div>
   <div class="wrap">
     <div class="center">
-      <p class="kicker rv">Get the game</p>
-      <h2 class="rv d1">Support an<br>independent horror game.</h2>
-      <div class="methods rv d2"><span><i class="fa-brands fa-paypal"></i> PayPal</span><span><i class="fa-brands fa-pix"></i> Pix</span><span><i class="fa-brands fa-steam"></i> Steam goal</span></div>
+      <p class="kicker rv"><span data-t="t5">Get the game</span></p>
+      <h2 class="rv d1"><span data-t="t42">Support an<br>independent horror game.</span></h2>
+      <div class="methods rv d2"><span><i class="fa-brands fa-paypal"></i> PayPal</span><span><i class="fa-brands fa-pix"></i> Pix</span><span><span data-t="t43"><i class="fa-brands fa-steam"></i> Steam goal</span></span></div>
     </div>
     <div class="cards">
       <div class="card main rv">
-        <p class="kicker">Full game</p>
+        <p class="kicker"><span data-t="t44">Full game</span></p>
         <p class="price">$3.90 <small>USD</small></p>
-        <p>The full game for $3.90. Want to give more? Any amount helps.</p>
+        <p><span data-t="t45">The full game for $3.90. Want to give more? Any amount helps.</span></p>
         <div class="amounts" id="amounts">
           <button type="button" data-v="3.90" aria-pressed="true">$3.90</button>
                     <button type="button" data-v="5">$5</button>
@@ -362,27 +369,27 @@ footer a:hover{color:var(--red)}
           <label class="custom">$<input id="custom" type="number" min="1" step="0.01" inputmode="decimal" placeholder="Other" aria-label="Other amount in US dollars"></label>
         </div>
         <a class="btn pay" id="payany" href="#" data-amount="3.90"><i class="fa-brands fa-paypal"></i> <span id="paylabel">Pay $3.90 with PayPal</span></a>
-        <p class="msg" aria-live="polite">PayPal opens in a new tab. Type the amount there.</p>
-        <p class="note"><i class="fa-solid fa-envelope red"></i> In the PayPal note, write your email and <span class="red">GAME</span> or <span class="red">DONATION</span>. Your download link goes to that email.</p>
+        <p class="msg" aria-live="polite"><span data-t="t46">PayPal opens in a new tab. Type the amount there.</span></p>
+        <p class="note"><span data-t="t47"><i class="fa-solid fa-envelope red"></i> In the PayPal note, write your email and <span class="red">GAME</span> or <span class="red">DONATION</span>. Your download link goes to that email.</span></p>
       </div>
       <div class="card qr rv d1">
-        <p class="kicker">Or scan with your phone</p>
+        <p class="kicker"><span data-t="t48">Or scan with your phone</span></p>
         <img src="assets/paypal-qr.png" alt="PayPal QR code to pay for Red Flags: The Marriage" width="600" height="600">
         <div class="howto">
-          <p><b class="red">01</b> Send $3.90 or more through PayPal.</p>
-          <p><b class="red">02</b> In the note, write your email and GAME or DONATION. Your download link goes there.</p>
-          <p><b class="red">03</b> Every payment counts toward the Steam goal.</p>
+          <p><span data-t="t49"><b class="red">01</b> Send $3.90 or more through PayPal.</span></p>
+          <p><span data-t="t50"><b class="red">02</b> In the note, write your email and GAME or DONATION. Your download link goes there.</span></p>
+          <p><span data-t="t51"><b class="red">03</b> Every payment counts toward the Steam goal.</span></p>
         </div>
       </div>
     </div>
 
     <details class="pix rv" id="pix">
-      <summary><i class="fa-brands fa-pix pixicon" aria-hidden="true"></i> Paying from Brazil? Use Pix <span class="chev">+</span></summary>
+      <summary><i class="fa-brands fa-pix pixicon" aria-hidden="true"></i> Está no Brasil? Pague com Pix <span class="chev">+</span></summary>
       <div class="pixbody">
         <div class="pixqr" id="pixqr">QR coming soon</div>
         <div>
-          <p>Paying from Brazil? The game is <span class="red">R$19.90</span> by Pix to the key below, and any amount helps. In the Pix message, write your email and GAME or DONATION. Your download link goes to that email.</p>
-          <div class="pixkey"><code id="pixkey">teago4@icloud.com</code><button type="button" class="btn ghost" id="pixcopy">Copy key</button></div>
+          <p>O jogo custa <span class="red">R$19,90</span> no Pix pela chave abaixo, e qualquer valor ajuda. Na mensagem do Pix, escreva seu e-mail e JOGO ou DOAÇÃO. O link de download vai para esse e-mail.</p>
+          <div class="pixkey"><code id="pixkey">teago4@icloud.com</code><button type="button" class="btn ghost" id="pixcopy">Copiar chave</button></div>
           <p class="msg" aria-live="polite"></p>
         </div>
       </div>
@@ -391,13 +398,13 @@ footer a:hover{color:var(--red)}
     <div class="goal rv" id="steam">
       <i class="fa-brands fa-steam steam" aria-hidden="true"></i>
       <div>
-        <h3>Help me bring the game to <span class="red">Steam</span>.</h3>
-        <p>Every $3.90 copy and every donation goes toward the $100 Steam fee. Give any amount and you'll get the game as a gift.</p>
+        <h3><span data-t="t52">Help me bring the game to <span class="red">Steam</span>.</span></h3>
+        <p><span data-t="t53">Every $3.90 copy and every donation goes toward the $100 Steam fee. Give any amount and you'll get the game as a gift.</span></p>
         <div class="bar" role="progressbar" aria-label="Steam goal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="barfill"></i></div>
         <div class="barlab"><span id="raised">$0 raised</span><span id="goalamt">Goal $100</span></div>
-        <p class="fine">Steam charges a $100 USD fee to put a new game on its store (<a href="https://partner.steamgames.com/doc/gettingstarted/appfee">Steamworks</a>).</p>
+        <p class="fine"><span data-t="t54">Steam charges a $100 USD fee to put a new game on its store (<a href="https://partner.steamgames.com/doc/gettingstarted/appfee">Steamworks</a>).</span></p>
       </div>
-      <a class="btn pay" href="#" data-any="1"><i class="fa-brands fa-paypal"></i> Give any amount</a>
+      <a class="btn pay" href="#" data-any="1"><span data-t="t55"><i class="fa-brands fa-paypal"></i> Give any amount</span></a>
     </div>
   </div>
 </section>
@@ -405,14 +412,14 @@ footer a:hover{color:var(--red)}
 <section class="reviews" id="reviews">
   <div class="wrap">
     <div class="center">
-      <p class="kicker rv">Player reviews</p>
-      <h2 class="rv d1">Did you see<br>the signs?</h2>
-      <p class="mute rv d2" style="margin-top:16px;letter-spacing:.15em">Verified players only. Reviews open when the game is out.</p>
+      <p class="kicker rv"><span data-t="t56">Player reviews</span></p>
+      <h2 class="rv d1"><span data-t="t57">Did you see<br>the signs?</span></h2>
+      <p class="mute rv d2" style="margin-top:16px;letter-spacing:.15em"><span data-t="t58">Verified players only. Reviews open when the game is out.</span></p>
     </div>
     <div class="revgrid">
-      <div class="empty rv"><span class="flag big"></span><p>No reviews yet.</p><p class="mute">Be the first to finish the game.</p></div>
+      <div class="empty rv"><span class="flag big"></span><p><span data-t="t59">No reviews yet.</span></p><p class="mute"><span data-t="t60">Be the first to finish the game.</span></p></div>
       <form class="card rv d1" id="revform" novalidate>
-        <p class="kicker">Rate the game</p>
+        <p class="kicker"><span data-t="t61">Rate the game</span></p>
         <div class="stars" role="radiogroup" aria-label="Rating">
           <input type="radio" name="r" id="r5" value="5"><label for="r5" title="5">&#9733;</label>
           <input type="radio" name="r" id="r4" value="4"><label for="r4" title="4">&#9733;</label>
@@ -420,10 +427,10 @@ footer a:hover{color:var(--red)}
           <input type="radio" name="r" id="r2" value="2"><label for="r2" title="2">&#9733;</label>
           <input type="radio" name="r" id="r1" value="1"><label for="r1" title="1">&#9733;</label>
         </div>
-        <label class="fld">Name<input id="rname" type="text" maxlength="40" autocomplete="nickname"></label>
-        <label class="fld">Your review<textarea id="rtext" rows="4" maxlength="600"></textarea></label>
-        <label class="fld">Proof you finished it<input id="rproof" type="text" maxlength="120" placeholder="Coming soon"></label>
-        <button class="btn" type="submit">Send review</button>
+        <label class="fld"><span data-t="t62">Name</span><input id="rname" type="text" maxlength="40" autocomplete="nickname"></label>
+        <label class="fld"><span data-t="t63">Your review</span><textarea id="rtext" rows="4" maxlength="600"></textarea></label>
+        <label class="fld"><span data-t="t64">Proof you finished it</span><input id="rproof" type="text" maxlength="120" placeholder="Coming soon"></label>
+        <button class="btn" type="submit"><span data-t="t65">Send review</span></button>
         <p class="msg" aria-live="polite"></p>
       </form>
     </div>
@@ -432,18 +439,18 @@ footer a:hover{color:var(--red)}
 
 <div class="wrap">
   <div class="release rv">
-    <div><span>Release</span><b>January 12, 2027</b></div>
-    <div><span>Platform</span><b>PC</b></div>
-    <div><span>Length</span><b>About 1 hour</b></div>
+    <div><span><span data-t="t66">Release</span></span><b><span data-t="t8">January 12, 2027</span></b></div>
+    <div><span><span data-t="t67">Platform</span></span><b>PC</b></div>
+    <div><span><span data-t="t68">Length</span></span><b><span data-t="t69">About 1 hour</span></b></div>
   </div>
 </div>
 
 <section class="breather end center">
   <div class="bg fade-y"><img src="assets/gallery/06-watched.jpg" alt=""></div>
   <div class="wrap">
-    <p class="kicker rv">Red Flags: The Marriage &middot; January 12, 2027</p>
-    <p class="line rv d1" style="margin-top:18px">You were<br><span class="red">warned.</span></p>
-    <a class="btn rv d2" href="#support">Get the game</a>
+    <p class="kicker rv"><span data-t="t70">Red Flags: The Marriage &middot; January 12, 2027</span></p>
+    <p class="line rv d1" style="margin-top:18px"><span data-t="t71">You were<br><span class="red">warned.</span></span></p>
+    <a class="btn rv d2" href="#support"><span data-t="t5">Get the game</span></a>
   </div>
 </section>
 
@@ -452,12 +459,39 @@ footer a:hover{color:var(--red)}
     <img src="assets/logo.png" alt="Red Flags: The Marriage">
     <span>&copy; 2026 Red Flags: The Marriage</span>
     <a class="ig" data-ig href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
-    <a href="#top">Back to top &uarr;</a>
+    <a href="#top"><span data-t="t72">Back to top &uarr;</span></a>
   </div>
 </footer>
 
 <script>
 {
+  // ===== languages: EN (written in the page), BR, ES =====
+  const L = {"pt": {"t0": "A história", "t1": "Personagens", "t2": "Galeria", "t3": "Avaliações", "t4": "Apoie", "t5": "Garanta o jogo", "t6": "Alguns votos nunca deveriam ser cumpridos.", "t7": "Um jogo de terror psicológico em primeira pessoa", "t8": "12 de janeiro de 2027", "t9": "Compre por US$3,90", "t10": "<i class=\"fa-brands fa-steam\"></i> Ajude a levar para a Steam", "t11": "Role", "t12": "Todo casamento dá sinais", "t13": "Eles escolheram<br>não <span class=\"red flick rv d2\">ver</span>.", "t14": "Uma casa em silêncio.<br>Uma mão <span class=\"red\">amiga</span>.", "t15": "Bill e Jess estão cansados. O casamento deles ficou em silêncio do jeito errado.", "t16": "Então, quando o Padre Lawson, um padre gentil da igreja da cidade, oferece ajuda, eles deixam ele entrar. Na casa. Nas noites. No casamento.", "t17": "Você é o Bill. Os sinais estão por toda parte. <span class=\"red\">Se você vai vê-los, depende de você.</span>", "t18": "Ele restaura<br>casamentos.", "t19": "É o que todos dizem.", "t20": "Os personagens", "t21": "Três pessoas.<br>Uma casa.", "t22": "Você", "t23": "Cansado. Calado. Ainda tentando.", "t24": "A esposa", "t25": "Ela ainda quer acreditar.", "t26": "O padre", "t27": "Padre Lawson", "t28": "Ele só quer ajudar.", "t29": "O jogo", "t30": "Não ignore<br>os sinais.", "t31": "Terror narrativo em primeira pessoa<small>Você vive tudo pelos olhos do Bill.</small>", "t32": "Cerca de uma hora<small>Uma noite. De uma vez só.</small>", "t33": "Quartos escuros, abajures, neblina<small>Visual granulado de PS1 e VHS.</small>", "t34": "Medo lento e silencioso<small>Pequenos momentos que parecem errados.</small>", "t35": "Uma história com um segredo<small>O final mostra quem ele é de verdade.</small>", "t36": "Cidade pequena americana<small>No fim da tarde e depois que escurece.</small>", "t37": "Imagens", "t38": "De dentro<br>da casa.", "t39": "Trailer em breve", "t40": "Fique ligado", "t41": "Até que a morte<br>nos <span style=\"color:#000\">separe.</span>", "t42": "Apoie um<br>jogo de terror independente.", "t43": "<i class=\"fa-brands fa-steam\"></i> Meta da Steam", "t44": "Jogo completo", "t45": "O jogo completo por US$3,90. Quer dar mais? Qualquer valor ajuda.", "t46": "O PayPal abre em outra aba. Digite o valor lá.", "t47": "<i class=\"fa-solid fa-envelope red\"></i> Na nota do PayPal, escreva seu e-mail e <span class=\"red\">JOGO</span> ou <span class=\"red\">DOAÇÃO</span>. O link de download vai para esse e-mail.", "t48": "Ou escaneie com o celular", "t49": "<b class=\"red\">01</b> Envie US$3,90 ou mais pelo PayPal.", "t50": "<b class=\"red\">02</b> Na nota, escreva seu e-mail e JOGO ou DOAÇÃO. O link de download vai para lá.", "t51": "<b class=\"red\">03</b> Todo pagamento conta para a meta da Steam.", "t52": "Me ajude a levar o jogo para a <span class=\"red\">Steam</span>.", "t53": "Cada cópia de US$3,90 e cada doação vai para a taxa de US$100 da Steam. Doe qualquer valor e ganhe o jogo de presente.", "t54": "A Steam cobra uma taxa de US$100 para colocar um jogo novo na loja (<a href=\"https://partner.steamgames.com/doc/gettingstarted/appfee\">Steamworks</a>).", "t55": "<i class=\"fa-brands fa-paypal\"></i> Doe qualquer valor", "t56": "Avaliações dos jogadores", "t57": "Você viu<br>os sinais?", "t58": "Só para quem zerou. As avaliações abrem no lançamento.", "t59": "Nenhuma avaliação ainda.", "t60": "Seja o primeiro a zerar o jogo.", "t61": "Avalie o jogo", "t62": "Nome", "t63": "Sua avaliação", "t64": "Prova de que você zerou", "t65": "Enviar avaliação", "t66": "Lançamento", "t67": "Plataforma", "t68": "Duração", "t69": "Cerca de 1 hora", "t70": "Red Flags: The Marriage &middot; 12 de janeiro de 2027", "t71": "Você foi<br><span class=\"red\">avisado.</span>", "t72": "Voltar ao topo &uarr;"}, "es": {"t0": "La historia", "t1": "Personajes", "t2": "Galería", "t3": "Reseñas", "t4": "Apoya", "t5": "Consigue el juego", "t6": "Hay votos que nunca deberían cumplirse.", "t7": "Un juego de terror psicológico en primera persona", "t8": "12 de enero de 2027", "t9": "Cómpralo por US$3,90", "t10": "<i class=\"fa-brands fa-steam\"></i> Ayuda a llevarlo a Steam", "t11": "Desliza", "t12": "Todo matrimonio da señales", "t13": "Eligieron<br>no <span class=\"red flick rv d2\">verlas</span>.", "t14": "Una casa en silencio.<br>Una mano <span class=\"red\">amiga</span>.", "t15": "Bill y Jess están cansados. Su matrimonio se quedó en silencio de la peor manera.", "t16": "Así que cuando el Padre Lawson, un cura amable de la iglesia del pueblo, ofrece ayuda, lo dejan entrar. En su casa. En sus noches. En su matrimonio.", "t17": "Eres Bill. Las señales están por todas partes. <span class=\"red\">Verlas o no depende de ti.</span>", "t18": "Él restaura<br>matrimonios.", "t19": "Eso dicen todos.", "t20": "Los personajes", "t21": "Tres personas.<br>Una casa.", "t22": "Tú", "t23": "Cansado. Callado. Todavía lo intenta.", "t24": "Su esposa", "t25": "Ella todavía quiere creer.", "t26": "El cura", "t27": "Padre Lawson", "t28": "Él solo quiere ayudar.", "t29": "El juego", "t30": "No ignores<br>las señales.", "t31": "Terror narrativo en primera persona<small>Lo vives con los ojos de Bill.</small>", "t32": "Cerca de una hora<small>Una noche. De una sola vez.</small>", "t33": "Cuartos oscuros, lámparas, niebla<small>Estilo granulado de PS1 y VHS.</small>", "t34": "Miedo lento y silencioso<small>Pequeños momentos que se sienten mal.</small>", "t35": "Una historia con un secreto<small>El final revela quién es él en realidad.</small>", "t36": "Pueblo pequeño de Estados Unidos<small>Al atardecer y de noche.</small>", "t37": "Imágenes", "t38": "Desde dentro<br>de la casa.", "t39": "Tráiler muy pronto", "t40": "Atento", "t41": "Hasta que la muerte<br>nos <span style=\"color:#000\">separe.</span>", "t42": "Apoya un<br>juego de terror independiente.", "t43": "<i class=\"fa-brands fa-steam\"></i> Meta de Steam", "t44": "Juego completo", "t45": "El juego completo por US$3,90. Si quieres dar más, cualquier monto ayuda.", "t46": "PayPal se abre en otra pestaña. Escribe el monto ahí.", "t47": "<i class=\"fa-solid fa-envelope red\"></i> En la nota de PayPal, escribe tu correo y <span class=\"red\">JUEGO</span> o <span class=\"red\">DONACIÓN</span>. El enlace de descarga llega a ese correo.", "t48": "O escanea con tu teléfono", "t49": "<b class=\"red\">01</b> Envía US$3,90 o más por PayPal.", "t50": "<b class=\"red\">02</b> En la nota, escribe tu correo y JUEGO o DONACIÓN. El enlace de descarga llega ahí.", "t51": "<b class=\"red\">03</b> Cada pago cuenta para la meta de Steam.", "t52": "Ayúdame a llevar el juego a <span class=\"red\">Steam</span>.", "t53": "Cada copia de US$3,90 y cada donación va para la tarifa de US$100 de Steam. Dona cualquier monto y recibe el juego de regalo.", "t54": "Steam cobra una tarifa de US$100 para poner un juego nuevo en su tienda (<a href=\"https://partner.steamgames.com/doc/gettingstarted/appfee\">Steamworks</a>).", "t55": "<i class=\"fa-brands fa-paypal\"></i> Dona cualquier monto", "t56": "Reseñas de jugadores", "t57": "Las señales<br>estaban ahí.", "t58": "Solo jugadores verificados. Las reseñas abren con el lanzamiento.", "t59": "Todavía no hay reseñas.", "t60": "Sé el primero en terminar el juego.", "t61": "Califica el juego", "t62": "Nombre", "t63": "Tu reseña", "t64": "Prueba de que lo terminaste", "t65": "Enviar reseña", "t66": "Lanzamiento", "t67": "Plataforma", "t68": "Duración", "t69": "Cerca de 1 hora", "t70": "Red Flags: The Marriage &middot; 12 de enero de 2027", "t71": "Estabas<br><span class=\"red\">advertido.</span>", "t72": "Volver arriba &uarr;"}};
+  const UI = {
+    en: {pay: v => v ? `Pay $${v} with PayPal` : 'Pay with PayPal', type: v => v ? `Type $${v} on PayPal to finish.` : 'Type any amount on PayPal to finish.', raised: v => `$${v} raised`, goal: v => `Goal $${v}`, other: 'Other', proof: 'Coming soon', rev: 'Reviews open when the game is out. Only players who finished it can post.', ig: 'Instagram coming soon',
+         caps: ['The church', 'The drive home', 'Dinner', 'The visit', 'Father Lawson', 'Watched', 'Tail lights', 'Candlelight', 'The stranger']},
+    pt: {pay: v => v ? `Pagar US$${v.replace('.', ',')} com PayPal` : 'Pagar com PayPal', type: v => v ? `Digite US$${v.replace('.', ',')} no PayPal para concluir.` : 'Digite qualquer valor no PayPal para concluir.', raised: v => `US$${v} arrecadados`, goal: v => `Meta US$${v}`, other: 'Outro', proof: 'Em breve', rev: 'As avaliações abrem no lançamento. Só quem zerou pode avaliar.', ig: 'Instagram em breve',
+         caps: ['A igreja', 'A volta para casa', 'O jantar', 'A visita', 'Padre Lawson', 'Observados', 'Luzes traseiras', 'Luz de vela', 'O estranho']},
+    es: {pay: v => v ? `Pagar US$${v.replace('.', ',')} con PayPal` : 'Pagar con PayPal', type: v => v ? `Escribe US$${v.replace('.', ',')} en PayPal para terminar.` : 'Escribe cualquier monto en PayPal para terminar.', raised: v => `US$${v} recaudados`, goal: v => `Meta US$${v}`, other: 'Otro', proof: 'Muy pronto', rev: 'Las reseñas abren con el lanzamiento. Solo quien lo terminó puede publicar.', ig: 'Instagram muy pronto',
+         caps: ['La iglesia', 'El regreso a casa', 'La cena', 'La visita', 'Padre Lawson', 'Observados', 'Luces traseras', 'Luz de vela', 'El extraño']}
+  };
+  const spans = [...document.querySelectorAll('[data-t]')];
+  spans.forEach(e => e.dataset.en = e.innerHTML);
+  let lang = 'en';
+  const ui = () => UI[lang];
+  function setLang(l) {
+    lang = UI[l] ? l : 'en';
+    document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+    spans.forEach(e => { e.innerHTML = lang === 'en' ? e.dataset.en : (L[lang][e.dataset.t] ?? e.dataset.en); });
+    document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+    document.querySelectorAll('#track figcaption').forEach((c, i) => c.innerHTML = `${String(i + 1).padStart(2, '0')} &mdash; ${ui().caps[i]}`);
+    document.getElementById('custom').placeholder = ui().other;
+    document.getElementById('rproof').placeholder = ui().proof;
+    if (typeof refresh === 'function') refresh();
+    try { localStorage.setItem('rf-lang', lang); } catch {}
+  }
+  document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
   // ===== EDIT HERE =====
   // Your PayPal link (from your PayPal QR code).
   const PAYPAL_URL = 'https://www.paypal.com/qrcodes/p2pqrc/76DZQCBPMNA4J';
@@ -484,7 +518,7 @@ footer a:hover{color:var(--red)}
   const payany = document.getElementById('payany');
   const custom = document.getElementById('custom');
   const btns = [...document.querySelectorAll('#amounts button')];
-  const label = () => { const v = payany.dataset.amount; document.getElementById('paylabel').textContent = v ? `Pay $${v} with PayPal` : 'Pay with PayPal'; };
+  const label = () => { const v = payany.dataset.amount; document.getElementById('paylabel').textContent = ui().pay(v); };
   btns.forEach(b => b.addEventListener('click', () => {
     btns.forEach(x => x.setAttribute('aria-pressed', x === b)); custom.value = ''; payany.dataset.amount = b.dataset.v; label();
   }));
@@ -499,14 +533,13 @@ footer a:hover{color:var(--red)}
     a.addEventListener('click', () => {
       const msg = a.parentElement.querySelector('.msg');
       const v = a.dataset.any ? '' : a.dataset.amount;
-      if (msg) msg.textContent = v ? `Type $${v} on PayPal to finish.` : 'Type any amount on PayPal to finish.';
+      if (msg) { msg.dataset.v = v || 'any'; msg.textContent = ui().type(v); }
     });
   });
 
   // Instagram
   document.querySelectorAll('[data-ig]').forEach(a => {
     if (INSTAGRAM_URL) { a.href = INSTAGRAM_URL; a.target = '_blank'; a.rel = 'noopener'; a.removeAttribute('data-ig'); }
-    else a.title = 'Instagram coming soon';
   });
 
   // Pix
@@ -515,20 +548,18 @@ footer a:hover{color:var(--red)}
   else { const q = document.getElementById('pixqr'); q.style.backgroundImage = `url(${PIX_QR})`; q.classList.add('has'); q.setAttribute('role', 'img'); q.setAttribute('aria-label', 'Pix QR code'); }
   document.getElementById('pixcopy').addEventListener('click', async e => {
     const msg = e.target.closest('div').parentElement.querySelector('.msg');
-    if (!PIX_KEY) { msg.textContent = 'Pix key coming soon.'; return; }
-    try { await navigator.clipboard.writeText(PIX_KEY); msg.textContent = 'Pix key copied.'; } catch { msg.textContent = 'Copy the key above by hand.'; }
+    if (!PIX_KEY) { msg.textContent = 'Chave Pix em breve.'; return; }
+    try { await navigator.clipboard.writeText(PIX_KEY); msg.textContent = 'Chave Pix copiada.'; } catch { msg.textContent = 'Copie a chave acima.'; }
   });
 
   // Steam goal
   const pct = Math.min(100, Math.round(STEAM_RAISED / STEAM_GOAL * 100));
-  document.getElementById('raised').textContent = `$${STEAM_RAISED} raised`;
-  document.getElementById('goalamt').textContent = `Goal $${STEAM_GOAL}`;
   document.querySelector('.bar').setAttribute('aria-valuenow', pct);
 
   // reviews: not live yet, nothing is saved or sent
   document.getElementById('revform').addEventListener('submit', e => {
     e.preventDefault();
-    e.target.querySelector('.msg').textContent = 'Reviews open when the game is out. Only players who finished it can post.';
+    const m = e.target.querySelector('.msg'); m.dataset.rev = 1; m.textContent = ui().rev;
   });
 
   // nav + reveal
@@ -558,6 +589,20 @@ footer a:hover{color:var(--red)}
   document.querySelectorAll('.rv').forEach(el => io.observe(el));
   const barObs = new IntersectionObserver(es => { if (es[0].isIntersecting) { document.getElementById('barfill').style.width = Math.max(pct, 2) + '%'; barObs.disconnect(); } }, {threshold: .5});
   barObs.observe(document.querySelector('.bar'));
+
+  // texts written by script, redrawn when the language changes
+  function refresh() {
+    label();
+    document.getElementById('raised').textContent = ui().raised(STEAM_RAISED);
+    document.getElementById('goalamt').textContent = ui().goal(STEAM_GOAL);
+    document.querySelectorAll('[data-ig]').forEach(a => a.title = ui().ig);
+    document.querySelectorAll('.msg[data-v]').forEach(m => m.textContent = ui().type(m.dataset.v === 'any' ? '' : m.dataset.v));
+    document.querySelectorAll('.msg[data-rev]').forEach(m => m.textContent = ui().rev);
+  }
+  let saved = null;
+  try { saved = localStorage.getItem('rf-lang'); } catch {}
+  const nl = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  setLang(saved || (nl === 'pt' ? 'pt' : nl === 'es' ? 'es' : 'en'));
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
