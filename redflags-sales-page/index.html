@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Flags: The Marriage</title>
+<meta name="claude:search" content="Sales and support page for Red Flags: The Marriage, a first-person psychological horror game about a couple and a priest who promises to restore their marriage. Dark scroll-driven landing page with masked game screenshots, red and black type, a gallery, a pay-what-you-want section, a player reviews form and a goal to bring the game to Steam.">
+<meta name="description" content="Red Flags: The Marriage. A first-person psychological horror game. Some vows should never be kept.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+@font-face{font-family:Imprint;src:url(assets/imprint.ttf) format("truetype");font-display:swap}
+:root{color-scheme:dark;--bg:#070606;--ink:#ece6de;--mute:#8a827b;--red:#de0000;--deep:#3a0003;--line:rgba(236,230,222,.14)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 19px/1.35 Imprint,"Bebas Neue",Impact,"Arial Narrow",sans-serif;letter-spacing:.03em;overflow-x:clip;text-transform:uppercase}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0;font-weight:400}
+::selection{background:var(--red);color:#000}
+
+/* film grain + vignette over everything */
+body::before{content:"";position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.09;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(6) infinite}
+body::after{content:"";position:fixed;inset:0;z-index:49;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.65));}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(1%,3%)}}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;gap:24px;padding:14px clamp(16px,4vw,48px);transition:background .4s}
+nav.solid{background:rgba(7,6,6,.9);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .mark{height:34px;width:auto}
+nav .links{display:flex;gap:22px;margin-left:auto;font-size:16px;letter-spacing:.12em}
+nav .links a{text-decoration:none;color:var(--mute)}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border:1px solid var(--red);background:var(--red);color:#000;text-decoration:none;font:inherit;font-size:18px;letter-spacing:.12em;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--red)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--red);color:var(--red)}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+nav .ig{font-size:24px;color:var(--ink);text-decoration:none;display:grid;place-items:center;min-width:44px;min-height:44px}
+nav .ig:hover,footer .ig:hover{color:var(--red)}
+@media(min-width:761px){nav .ig{margin-left:-4px}}
+footer .ig i{font-size:20px;vertical-align:-2px;margin-right:6px}
+nav .btn{min-height:40px;padding:8px 18px;font-size:15px}
+@media(max-width:760px){nav .links{display:none}nav .ig{margin-left:auto}}
+
+/* masked full-bleed backgrounds */
+.bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.bg img{width:100%;height:100%;object-fit:cover}
+.fade-b{-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.fade-y{-webkit-mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
+.fade-r{-webkit-mask-image:linear-gradient(90deg,transparent 5%,#000 60%);mask-image:linear-gradient(90deg,transparent 5%,#000 60%)}
+.fade-l{-webkit-mask-image:linear-gradient(270deg,transparent 5%,#000 60%);mask-image:linear-gradient(270deg,transparent 5%,#000 60%)}
+.dim img{opacity:.55}
+
+section{position:relative;isolation:isolate}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,5vw,56px)}
+.center{text-align:center}
+.red{color:var(--red)}
+.mute{color:var(--mute)}
+.kicker{font-size:15px;letter-spacing:.35em;color:var(--red)}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:end;justify-items:center;padding:110px 0 92px}
+.hero .bg{bottom:34%}
+@media(max-width:760px){.hero .bg{bottom:auto;top:60px;height:47svh}.scrollhint{display:none}.hero .bg img{object-position:50% 55%}}
+.hero .bg img{object-position:50% 52%;filter:brightness(1.35) saturate(.9) contrast(1.05)}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(7,6,6,.45),transparent 22%,transparent 70%,var(--bg))}
+.hero .logo{width:min(480px,72vw);margin:0 auto 20px;filter:drop-shadow(0 6px 30px rgba(0,0,0,.8))}
+.hero .tag{font-size:clamp(22px,3.2vw,34px);letter-spacing:.08em}
+.hero .sub{margin-top:10px;font-size:15px;letter-spacing:.25em;color:var(--mute)}
+@media(max-width:760px){.hero{padding-bottom:84px}.hero .tag{font-size:20px}.hero .sub{font-size:12px;letter-spacing:.18em}.hero .date{margin-top:14px;font-size:20px;letter-spacing:.3em;color:var(--red)}
+.hero .cta{margin-top:24px}.hero .cta .btn{min-height:44px;font-size:15px;padding:10px 18px}}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.scrollhint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:13px;letter-spacing:.4em;color:var(--mute)}
+.scrollhint::after{content:"";display:block;width:1px;height:36px;margin:10px auto 0;background:linear-gradient(var(--red),transparent);animation:drip 2.2s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* big concept lines */
+.concept{padding:clamp(110px,18vw,220px) 0}
+.concept .big{font-size:clamp(46px,9vw,124px);line-height:.95}
+.concept .small{margin-top:26px;font-size:clamp(18px,2vw,22px);color:var(--mute);letter-spacing:.2em}
+
+/* split story */
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,70px);align-items:center;padding-block:clamp(80px,12vw,150px)}
+.split p{font-size:clamp(20px,2.1vw,25px);line-height:1.32;color:#d9d1c8}
+.split p+p{margin-top:20px}
+.split h2{font-size:clamp(40px,5.5vw,72px);line-height:.98;margin:14px 0 26px}
+.frame{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--line)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.18) 2px 3px);pointer-events:none}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
+
+/* red breather */
+.breather{padding:0 0 clamp(70px,9vw,120px)}
+.breather .bg{position:relative;inset:auto;z-index:0;width:100%;aspect-ratio:16/9;max-height:92svh}
+.breather .bg img{object-position:center}
+.breather .wrap{position:relative;margin-top:-5vw}
+.breather .line{font-size:clamp(38px,7vw,96px);line-height:.95;text-shadow:0 4px 40px rgba(0,0,0,.8)}
+.breather .note{margin-top:18px;font-size:16px;letter-spacing:.35em}
+
+/* characters */
+.cast{padding:clamp(90px,12vw,150px) 0}
+.cast h2,.gallery h2,.feat h2,.support h2{font-size:clamp(40px,6vw,78px);line-height:.95;margin-top:12px}
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,26px);margin-top:56px}
+.person{position:relative;aspect-ratio:3/4;overflow:hidden;background:#000}
+.person img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(.6) contrast(1.1);transition:filter .6s,transform 1.2s;-webkit-mask-image:linear-gradient(#000 45%,transparent 98%);mask-image:linear-gradient(#000 45%,transparent 98%)}
+.person:hover img{filter:grayscale(0) contrast(1.1);transform:scale(1.04)}
+.person .cap{position:absolute;left:0;right:0;bottom:0;padding:22px}
+.person h3{font-size:clamp(30px,3.4vw,46px);line-height:1}
+.person p{margin-top:6px;font-size:16px;letter-spacing:.12em;color:#cfc6bc}
+.person .role{font-size:13px;letter-spacing:.35em;color:var(--red);margin-bottom:6px}
+@media(max-width:820px){.people{grid-template-columns:minmax(0,1fr)}.person{aspect-ratio:4/3}}
+
+/* features */
+.feat{padding:clamp(90px,12vw,150px) 0}
+.feat .bg{left:46%}
+.feat .bg img{object-position:58% 40%}
+@media(max-width:820px){.feat{padding-top:0}.feat .bg{position:relative;inset:auto;z-index:0;aspect-ratio:16/10;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent);margin-bottom:-8vw}.feat .bg img{opacity:.8}}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:46px;max-width:880px}
+.item{display:flex;gap:18px;padding:22px 0;border-top:1px solid var(--line);font-size:clamp(20px,2vw,24px)}
+.item .flag{flex:none;width:16px;height:22px;margin-top:3px;background:var(--red);clip-path:polygon(0 0,100% 0,72% 45%,100% 90%,0 90%)}
+.item small{display:block;margin-top:4px;font-size:15px;color:var(--mute);letter-spacing:.08em}
+@media(max-width:720px){.list{grid-template-columns:minmax(0,1fr)}}
+
+/* gallery */
+.gallery{padding:clamp(90px,12vw,150px) 0 60px}
+.ghead{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:22px;cursor:pointer}
+.arrows button:hover{border-color:var(--red);color:var(--red)}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding:0 clamp(18px,5vw,56px) 18px;scrollbar-width:thin;scrollbar-color:var(--red) transparent}
+.track figure{flex:0 0 min(78vw,900px);margin:0;scroll-snap-align:center;position:relative}
+.track img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line)}
+.track figcaption{margin-top:10px;font-size:14px;letter-spacing:.3em;color:var(--mute)}
+
+/* trailer */
+.trailer{padding:40px 0 clamp(90px,12vw,150px)}
+.screen{position:relative;aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line);display:grid;place-items:center;text-align:center}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22;filter:grayscale(.6) blur(3px)}
+.screen .play{position:relative;width:86px;height:86px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;color:var(--red);font-size:26px}
+.screen .t{position:relative;font-size:clamp(24px,3vw,36px)}
+.screen .s{position:relative;font-size:14px;letter-spacing:.35em;color:var(--mute);margin-top:8px}
+.rec{position:absolute;top:18px;left:22px;font-size:15px;letter-spacing:.2em;color:var(--red)}
+.rec::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:8px;animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* support */
+.support{padding:clamp(100px,14vw,170px) 0}
+.support .bg img{object-position:50% 60%}
+.methods{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 28px;margin-top:26px;font-size:18px;letter-spacing:.15em;color:var(--mute)}
+.methods i{font-size:26px;color:var(--ink);margin-right:8px;vertical-align:-3px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:54px}
+.card{background:rgba(7,6,6,.82);border:1px solid var(--line);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:16px;backdrop-filter:blur(4px)}
+.card.main{border-color:var(--red)}
+.price{font-size:clamp(64px,8vw,104px);line-height:.9;color:var(--red)}
+.price small{font-size:.32em;color:var(--mute);letter-spacing:.2em}
+.card p{font-size:18px;color:#cfc6bc}
+.amounts{display:flex;flex-wrap:wrap;gap:10px}
+.amounts button{min-height:46px;min-width:74px;padding:8px 16px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:20px;cursor:pointer}
+.amounts button[aria-pressed=true]{border-color:var(--red);color:#000;background:var(--red)}
+.custom{display:flex;align-items:center;gap:8px;border:1px solid var(--line);padding:0 12px;min-height:46px}
+.custom input{width:90px;background:transparent;border:0;color:var(--ink);font:inherit;font-size:20px;letter-spacing:.05em}
+.card .btn{margin-top:auto}
+.card.qr img{width:min(220px,60%);height:auto;margin:0 auto;border-radius:10px}
+.note{font-size:16px;color:#cfc6bc;border-left:2px solid var(--red);padding-left:12px}
+.howto p{margin-top:12px;font-size:19px;color:#d9d1c8}.howto b{font-weight:400;margin-right:10px}
+.pp{margin-top:auto;font-size:14px;letter-spacing:.2em;color:var(--mute)}
+.msg{font-size:15px;color:var(--red);min-height:1.3em}
+@media(max-width:820px){.cards{grid-template-columns:minmax(0,1fr)}}
+
+.pix{margin-top:22px;border:1px solid var(--line);background:rgba(7,6,6,.82)}
+.pix summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:18px clamp(18px,3vw,30px);font-size:20px;min-height:56px}
+.pix summary::-webkit-details-marker{display:none}
+.pixicon{font-size:30px;color:#32bcad}
+.chev{margin-left:auto;color:var(--red);font-size:26px;transition:transform .3s}
+.pix[open] .chev{transform:rotate(45deg)}
+.pixbody{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;padding:0 clamp(18px,3vw,30px) 26px}
+.pixbody p{font-size:17px;color:#cfc6bc}
+.pixqr{width:170px;aspect-ratio:1;border:1px dashed var(--line);display:grid;place-items:center;text-align:center;font-size:14px;color:var(--mute);background:#f3f3f3 center/contain no-repeat}
+.pixqr.has{border:0;font-size:0}
+.pixkey{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.pixkey code{font:16px/1.3 system-ui,sans-serif;text-transform:none;letter-spacing:0;background:rgba(236,230,222,.06);border:1px solid var(--line);padding:12px 14px;overflow-wrap:anywhere}
+.pixkey .btn{min-height:46px;font-size:15px;padding:8px 18px}
+@media(max-width:640px){.pixbody{grid-template-columns:minmax(0,1fr)}.pixqr{margin:0 auto}}
+.goal{margin-top:22px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(18px,3vw,40px);align-items:center;border:1px solid var(--line);padding:clamp(24px,3vw,40px);background:linear-gradient(90deg,rgba(58,0,3,.85),rgba(7,6,6,.85))}
+.goal .steam{font-size:clamp(54px,7vw,84px);color:var(--ink)}
+.goal h3{font-size:clamp(26px,3vw,40px);line-height:1}
+.goal p{margin-top:8px;font-size:17px;color:#cfc6bc}
+.bar{margin-top:18px;height:14px;background:rgba(236,230,222,.1);position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--red);width:0;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.barlab{display:flex;justify-content:space-between;margin-top:8px;font-size:15px;color:var(--mute);letter-spacing:.12em}
+.fine{margin-top:10px;font-size:13px;color:var(--mute);letter-spacing:.06em;text-transform:none;font-family:system-ui,sans-serif}
+.fine a{color:var(--mute)}
+@media(max-width:820px){.goal{grid-template-columns:minmax(0,1fr)}.goal .steam{font-size:56px}}
+
+.reviews{padding:clamp(90px,12vw,150px) 0}
+.reviews h2{font-size:clamp(40px,6vw,78px);line-height:.95;margin-top:12px}
+.revgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:54px}
+.empty{border:1px dashed var(--line);display:grid;place-items:center;align-content:center;gap:8px;text-align:center;padding:48px 20px;font-size:26px}
+.empty .mute{font-size:16px;letter-spacing:.2em}
+.flag.big{display:block;width:30px;height:42px;background:var(--red);clip-path:polygon(0 0,100% 0,72% 45%,100% 90%,0 90%);margin-bottom:10px}
+.stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px}
+.stars input{position:absolute;opacity:0;pointer-events:none}
+.stars label{font-size:34px;line-height:1;color:#3a3532;cursor:pointer;padding:4px;font-family:system-ui,sans-serif}
+.stars input:checked~label,.stars label:hover,.stars label:hover~label{color:var(--red)}
+.stars input:focus-visible+label{outline:2px solid var(--red)}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:14px;letter-spacing:.25em;color:var(--mute)}
+.fld input,.fld textarea{background:rgba(236,230,222,.05);border:1px solid var(--line);color:var(--ink);font:16px/1.4 system-ui,sans-serif;letter-spacing:0;text-transform:none;padding:12px;min-height:46px}
+.fld input:focus,.fld textarea:focus{outline:2px solid var(--red);outline-offset:0}
+@media(max-width:820px){.revgrid{grid-template-columns:minmax(0,1fr)}}
+/* release + end */
+.release{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.release div{padding:30px clamp(14px,3vw,30px);border-left:1px solid var(--line)}
+.release div:first-child{border-left:0}
+.release span{display:block;font-size:13px;letter-spacing:.35em;color:var(--red)}
+.release b{display:block;margin-top:6px;font-weight:400;font-size:clamp(22px,2.6vw,32px)}
+@media(max-width:640px){.release{grid-template-columns:minmax(0,1fr)}.release div{border-left:0;border-top:1px solid var(--line)}.release div:first-child{border-top:0}}
+.end .bg img{object-position:50% 55%}
+.end .line{font-size:clamp(50px,10vw,140px);line-height:.92}
+.end .btn{margin-top:40px}
+footer{border-top:1px solid var(--line);padding:34px 0 40px}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;letter-spacing:.2em;color:var(--mute)}
+footer img{height:30px;width:auto}
+footer a{text-decoration:none}
+footer a:hover{color:var(--red)}
+
+/* scroll reveal */
+.rv{opacity:0;transform:translateY(34px);filter:blur(6px);transition:opacity 1.1s ease,transform 1.1s ease,filter 1.1s ease}
+.rv.in{opacity:1;transform:none;filter:none}
+.rv.d1{transition-delay:.15s}.rv.d2{transition-delay:.3s}.rv.d3{transition-delay:.45s}
+.flick.in{animation:flick 1.6s 1}
+@keyframes flick{0%,18%,22%,62%,64%{opacity:1}20%,63%{opacity:.15}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none;filter:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#top" aria-label="Back to top"><img class="mark" src="assets/logo.png" alt="Red Flags: The Marriage"></a>
+  <div class="links"><a href="#story">The story</a><a href="#cast">Characters</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#support">Support</a></div>
+  <a class="ig" data-ig href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+  <a class="btn" href="#support">Get the game</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="bg fade-b"><img src="assets/gallery/01-church-at-night.jpg" alt=""></div>
+  <div class="wrap center">
+    <img class="logo rv" src="assets/logo.png" alt="Red Flags: The Marriage">
+    <p class="tag rv d1">Some vows should never be kept.</p>
+    <p class="sub rv d2">A first-person psychological horror game</p>
+    <p class="date rv d2">January 12, 2027</p>
+    <div class="cta rv d3">
+      <a class="btn" href="#support">Pre-sale $3.90</a>
+      <a class="btn ghost" href="#steam"><i class="fa-brands fa-steam"></i> Help bring it to Steam</a>
+    </div>
+  </div>
+  <div class="scrollhint">Scroll</div>
+</header>
+
+<section class="concept center">
+  <div class="wrap">
+    <p class="kicker rv">Every marriage has signs</p>
+    <h2 class="big rv d1" style="margin-top:22px">They chose<br>not to <span class="red flick rv d2">see</span> them.</h2>
+  </div>
+</section>
+
+<section id="story">
+  <div class="bg fade-y dim"><img src="assets/gallery/03-dinner.jpg" alt="" style="filter:blur(6px) saturate(.5);opacity:.28"></div>
+  <div class="wrap split">
+    <div class="frame rv"><img src="assets/gallery/03-dinner.jpg" alt="Bill and Jess eating dinner in silence in a dim kitchen"></div>
+    <div>
+      <p class="kicker rv">The story</p>
+      <h2 class="rv d1">A quiet house.<br>A <span class="red">helping</span> hand.</h2>
+      <p class="rv d2">Bill and Jess are tired. Their marriage has gone quiet in all the wrong ways.</p>
+      <p class="rv d2">So when Father Lawson, a gentle priest from the town church, offers to help, they let him in. Into their home. Into their nights. Into their marriage.</p>
+      <p class="rv d3">You play as Bill. The signs are everywhere. <span class="red">Whether you see them is up to you.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="breather center">
+  <div class="bg fade-y"><img src="assets/watcher-red.jpg" alt=""></div>
+  <div class="wrap">
+    <p class="line rv">He restores<br>marriages.</p>
+    <p class="note rv d1">That's what everyone says.</p>
+  </div>
+</section>
+
+<section class="cast" id="cast">
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker rv">The characters</p>
+      <h2 class="rv d1">Three people.<br>One house.</h2>
+    </div>
+    <div class="people">
+      <article class="person rv"><img src="assets/bill.jpg" alt="Bill"><div class="cap"><p class="role">You</p><h3>Bill</h3><p>Tired. Quiet. Still trying.</p></div></article>
+      <article class="person rv d1"><img src="assets/jess.jpg" alt="Jess"><div class="cap"><p class="role">His wife</p><h3>Jess</h3><p>She still wants to believe.</p></div></article>
+      <article class="person rv d2"><img src="assets/lawson.jpg" alt="Father Lawson"><div class="cap"><p class="role">The priest</p><h3 class="red">Father Lawson</h3><p>He only wants to help.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="feat">
+  <div class="bg fade-r dim"><img src="assets/gallery/05-father-lawson.jpg" alt=""></div>
+  <div class="wrap">
+    <p class="kicker rv">The game</p>
+    <h2 class="rv d1">Don't ignore<br>the signs.</h2>
+    <div class="list">
+      <div class="item rv"><span class="flag"></span><div>First-person narrative horror<small>You live it through Bill's eyes.</small></div></div>
+      <div class="item rv d1"><span class="flag"></span><div>About one hour long<small>One night in. One sitting.</small></div></div>
+      <div class="item rv"><span class="flag"></span><div>Dark rooms, warm lamps, fog<small>A grainy PS1 and VHS look.</small></div></div>
+      <div class="item rv d1"><span class="flag"></span><div>Slow, quiet dread<small>Small moments that feel wrong.</small></div></div>
+      <div class="item rv"><span class="flag"></span><div>A story with a secret<small>The ending tells you who he really is.</small></div></div>
+      <div class="item rv d1"><span class="flag"></span><div>Small-town America<small>At dusk, and after dark.</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap ghead">
+    <div><p class="kicker rv">Screenshots</p><h2 class="rv d1">From inside<br>the house.</h2></div>
+    <div class="arrows"><button id="prev" aria-label="Previous screenshot">&larr;</button><button id="next" aria-label="Next screenshot">&rarr;</button></div>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="Screenshots"></div>
+</section>
+
+<section class="trailer">
+  <div class="wrap">
+    <div class="screen rv">
+      <img src="assets/gallery/02-the-drive.jpg" alt="">
+      <span class="rec">Rec</span>
+      <div><div class="play"><i class="fa-solid fa-play"></i></div><p class="t">Trailer coming soon</p><p class="s">Stay tuned</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="breather center">
+  <div class="bg fade-y"><img src="assets/window-red.jpg" alt=""></div>
+  <div class="wrap">
+    <p class="line rv">Till death<br>do us <span style="color:#000">part.</span></p>
+  </div>
+</section>
+
+<section class="support" id="support">
+  <div class="bg fade-y"><img src="assets/gallery/07-tail-lights.jpg" alt="" style="opacity:.3;filter:blur(3px)"></div>
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker rv">Get the game</p>
+      <h2 class="rv d1">Support an<br>independent horror game.</h2>
+      <div class="methods rv d2"><span><i class="fa-brands fa-paypal"></i> PayPal</span><span><i class="fa-brands fa-pix"></i> Pix</span><span><i class="fa-brands fa-steam"></i> Steam goal</span></div>
+    </div>
+    <div class="cards">
+      <div class="card main rv">
+        <p class="kicker">Pre-sale price</p>
+        <p class="price">$3.90 <small><s>$9.90</s></small></p>
+        <p>Get the game for $3.90 before launch. After January 12, 2027 the price is $9.90. Want to give more? Any amount helps.</p>
+        <div class="amounts" id="amounts">
+          <button type="button" data-v="3.90" aria-pressed="true">$3.90</button>
+          <button type="button" data-v="9.90">$9.90</button>
+          <button type="button" data-v="15">$15</button>
+          <button type="button" data-v="25">$25</button>
+          <label class="custom">$<input id="custom" type="number" min="1" step="0.01" inputmode="decimal" placeholder="Other" aria-label="Other amount in US dollars"></label>
+        </div>
+        <a class="btn pay" id="payany" href="#" data-amount="3.90"><i class="fa-brands fa-paypal"></i> <span id="paylabel">Pay $3.90 with PayPal</span></a>
+        <p class="msg" aria-live="polite">PayPal opens in a new tab. Type the amount there.</p>
+        <p class="note"><i class="fa-solid fa-envelope red"></i> In the PayPal note, write your email and <span class="red">GAME</span> or <span class="red">DONATION</span>. Your download link goes to that email.</p>
+      </div>
+      <div class="card qr rv d1">
+        <p class="kicker">Or scan with your phone</p>
+        <img src="assets/paypal-qr.png" alt="PayPal QR code to pay for Red Flags: The Marriage" width="600" height="600">
+        <div class="howto">
+          <p><b class="red">01</b> Send $3.90 or more through PayPal.</p>
+          <p><b class="red">02</b> In the note, write your email and GAME or DONATION. Your download link goes there.</p>
+          <p><b class="red">03</b> Every payment counts toward the Steam goal.</p>
+        </div>
+      </div>
+    </div>
+
+    <details class="pix rv" id="pix">
+      <summary><i class="fa-brands fa-pix pixicon" aria-hidden="true"></i> Paying from Brazil? Use Pix <span class="chev">+</span></summary>
+      <div class="pixbody">
+        <div class="pixqr" id="pixqr">QR coming soon</div>
+        <div>
+          <p>Paying from Brazil? Send the pre-sale price in reais by Pix to the key below. In the Pix message, write your email and GAME or DONATION. Your download link goes to that email.</p>
+          <div class="pixkey"><code id="pixkey">teago4@icloud.com</code><button type="button" class="btn ghost" id="pixcopy">Copy key</button></div>
+          <p class="msg" aria-live="polite"></p>
+        </div>
+      </div>
+    </details>
+
+    <div class="goal rv" id="steam">
+      <i class="fa-brands fa-steam steam" aria-hidden="true"></i>
+      <div>
+        <h3>Help me bring the game to <span class="red">Steam</span>.</h3>
+        <p>Every $3.90 pre-sale and every donation goes toward the $100 Steam fee. Give any amount and you'll get the game as a gift.</p>
+        <div class="bar" role="progressbar" aria-label="Steam goal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="barfill"></i></div>
+        <div class="barlab"><span id="raised">$0 raised</span><span id="goalamt">Goal $100</span></div>
+        <p class="fine">Steam charges a $100 USD fee to put a new game on its store (<a href="https://partner.steamgames.com/doc/gettingstarted/appfee">Steamworks</a>).</p>
+      </div>
+      <a class="btn pay" href="#" data-any="1"><i class="fa-brands fa-paypal"></i> Give any amount</a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker rv">Player reviews</p>
+      <h2 class="rv d1">Did you see<br>the signs?</h2>
+      <p class="mute rv d2" style="margin-top:16px;letter-spacing:.15em">Verified players only. Reviews open when the game is out.</p>
+    </div>
+    <div class="revgrid">
+      <div class="empty rv"><span class="flag big"></span><p>No reviews yet.</p><p class="mute">Be the first to finish the game.</p></div>
+      <form class="card rv d1" id="revform" novalidate>
+        <p class="kicker">Rate the game</p>
+        <div class="stars" role="radiogroup" aria-label="Rating">
+          <input type="radio" name="r" id="r5" value="5"><label for="r5" title="5">&#9733;</label>
+          <input type="radio" name="r" id="r4" value="4"><label for="r4" title="4">&#9733;</label>
+          <input type="radio" name="r" id="r3" value="3"><label for="r3" title="3">&#9733;</label>
+          <input type="radio" name="r" id="r2" value="2"><label for="r2" title="2">&#9733;</label>
+          <input type="radio" name="r" id="r1" value="1"><label for="r1" title="1">&#9733;</label>
+        </div>
+        <label class="fld">Name<input id="rname" type="text" maxlength="40" autocomplete="nickname"></label>
+        <label class="fld">Your review<textarea id="rtext" rows="4" maxlength="600"></textarea></label>
+        <label class="fld">Proof you finished it<input id="rproof" type="text" maxlength="120" placeholder="Coming soon"></label>
+        <button class="btn" type="submit">Send review</button>
+        <p class="msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="release rv">
+    <div><span>Release</span><b>January 12, 2027</b></div>
+    <div><span>Platform</span><b>PC</b></div>
+    <div><span>Length</span><b>About 1 hour</b></div>
+  </div>
+</div>
+
+<section class="breather end center">
+  <div class="bg fade-y"><img src="assets/gallery/06-watched.jpg" alt=""></div>
+  <div class="wrap">
+    <p class="kicker rv">Red Flags: The Marriage &middot; January 12, 2027</p>
+    <p class="line rv d1" style="margin-top:18px">You were<br><span class="red">warned.</span></p>
+    <a class="btn rv d2" href="#support">Get the game</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo.png" alt="Red Flags: The Marriage">
+    <span>&copy; 2026 Red Flags: The Marriage</span>
+    <a class="ig" data-ig href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+    <a href="#top">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<script>
+{
+  // ===== EDIT HERE =====
+  // Your PayPal link (from your PayPal QR code).
+  const PAYPAL_URL = 'https://www.paypal.com/qrcodes/p2pqrc/76DZQCBPMNA4J';
+  const PIX_KEY = 'teago4@icloud.com';      // your Pix key, e.g. email or phone
+  const PIX_QR = '';       // path to your Pix QR image, e.g. 'assets/pix-qr.png'
+  const INSTAGRAM_URL = '';  // e.g. 'https://www.instagram.com/yourgame'
+  const STEAM_GOAL = 100;   // USD
+  const STEAM_RAISED = 0;   // USD raised so far, update by hand
+  // =====================
+
+  const shots = [
+    ['01-church-at-night', 'The church'], ['02-the-drive', 'The drive home'], ['03-dinner', 'Dinner'],
+    ['04-father-lawson-and-the-couple', 'The visit'], ['05-father-lawson', 'Father Lawson'], ['06-watched', 'Watched'],
+    ['07-tail-lights', 'Tail lights'], ['08-father-lawson-church-light', 'Candlelight'], ['09-the-stranger', 'The stranger']
+  ];
+  const track = document.getElementById('track');
+  track.innerHTML = shots.map(([f, c], i) => `<figure><img loading="lazy" src="assets/gallery/${f}.jpg" alt="${c}"><figcaption>${String(i + 1).padStart(2, '0')} &mdash; ${c}</figcaption></figure>`).join('');
+  const step = d => { const f = track.querySelector('figure'); track.scrollBy({left: d * (f.offsetWidth + 18), behavior: 'smooth'}); };
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+
+  // pay what you want
+  const payany = document.getElementById('payany');
+  const custom = document.getElementById('custom');
+  const btns = [...document.querySelectorAll('#amounts button')];
+  const label = () => { const v = payany.dataset.amount; document.getElementById('paylabel').textContent = v ? `Pay $${v} with PayPal` : 'Pay with PayPal'; };
+  btns.forEach(b => b.addEventListener('click', () => {
+    btns.forEach(x => x.setAttribute('aria-pressed', x === b)); custom.value = ''; payany.dataset.amount = b.dataset.v; label();
+  }));
+  custom.addEventListener('input', () => {
+    btns.forEach(x => x.setAttribute('aria-pressed', false));
+    const v = parseFloat(custom.value); payany.dataset.amount = v > 0 ? v.toFixed(2) : ''; label();
+  });
+
+  // PayPal buttons
+  document.querySelectorAll('.pay').forEach(a => {
+    a.href = PAYPAL_URL; a.target = '_blank'; a.rel = 'noopener';
+    a.addEventListener('click', () => {
+      const msg = a.parentElement.querySelector('.msg');
+      const v = a.dataset.any ? '' : a.dataset.amount;
+      if (msg) msg.textContent = v ? `Type $${v} on PayPal to finish.` : 'Type any amount on PayPal to finish.';
+    });
+  });
+
+  // Instagram
+  document.querySelectorAll('[data-ig]').forEach(a => {
+    if (INSTAGRAM_URL) { a.href = INSTAGRAM_URL; a.target = '_blank'; a.rel = 'noopener'; a.removeAttribute('data-ig'); }
+    else a.title = 'Instagram coming soon';
+  });
+
+  // Pix
+  if (PIX_KEY) document.getElementById('pixkey').textContent = PIX_KEY;
+  if (!PIX_QR) { document.getElementById('pixqr').remove(); document.querySelector('.pixbody').style.gridTemplateColumns = 'minmax(0,1fr)'; }
+  else { const q = document.getElementById('pixqr'); q.style.backgroundImage = `url(${PIX_QR})`; q.classList.add('has'); q.setAttribute('role', 'img'); q.setAttribute('aria-label', 'Pix QR code'); }
+  document.getElementById('pixcopy').addEventListener('click', async e => {
+    const msg = e.target.closest('div').parentElement.querySelector('.msg');
+    if (!PIX_KEY) { msg.textContent = 'Pix key coming soon.'; return; }
+    try { await navigator.clipboard.writeText(PIX_KEY); msg.textContent = 'Pix key copied.'; } catch { msg.textContent = 'Copy the key above by hand.'; }
+  });
+
+  // Steam goal
+  const pct = Math.min(100, Math.round(STEAM_RAISED / STEAM_GOAL * 100));
+  document.getElementById('raised').textContent = `$${STEAM_RAISED} raised`;
+  document.getElementById('goalamt').textContent = `Goal $${STEAM_GOAL}`;
+  document.querySelector('.bar').setAttribute('aria-valuenow', pct);
+
+  // reviews: not live yet, nothing is saved or sent
+  document.getElementById('revform').addEventListener('submit', e => {
+    e.preventDefault();
+    e.target.querySelector('.msg').textContent = 'Reviews open when the game is out. Only players who finished it can post.';
+  });
+
+  // nav + reveal
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('solid', scrollY > 60);
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+  // in-page links: smooth scroll that centers the target on screen
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || a.classList.contains('pay')) return;
+    if (a.hasAttribute('data-ig')) { e.preventDefault(); return; }
+    const id = a.getAttribute('href').slice(1);
+    e.preventDefault();
+    const el = id && id !== 'top' ? document.getElementById(id) : null;
+    if (!el) { scrollTo({top: 0, behavior: calm ? 'auto' : 'smooth'}); return; }
+    el.querySelectorAll('.rv').forEach(x => x.classList.add('in')); el.classList.add('in');
+    const r = el.getBoundingClientRect();
+    const navH = nav.offsetHeight;
+    const room = innerHeight - navH;
+    const y = scrollY + r.top - navH - Math.max(0, (room - r.height) / 2);
+    scrollTo({top: Math.max(0, y), behavior: calm ? 'auto' : 'smooth'});
+  });
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {threshold: .18});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  const barObs = new IntersectionObserver(es => { if (es[0].isIntersecting) { document.getElementById('barfill').style.width = Math.max(pct, 2) + '%'; barObs.disconnect(); } }, {threshold: .5});
+  barObs.observe(document.querySelector('.bar'));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
